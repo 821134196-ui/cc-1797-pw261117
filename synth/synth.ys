@@ -1,0 +1,13 @@
+# Yosys 综合脚本：综合 sample_window_filter 并映射到内置触发器原语。
+# 用法（仓库根目录）：yosys -s synth/synth.ys > synth/synth.log 2>&1
+# 验收点（见 scripts/run_all.sh）：
+#   1) log 的 stat 单元直方图中不出现 $latch；
+#   2) PROC_DLATCH 对组合函数报告 "No latch inferred"；
+#   3) 写出的网表中所有 always 均为 @(posedge clk)。
+read_verilog -I rtl rtl/sample_window_filter.v
+synth -top sample_window_filter
+techmap
+dfflegalize -cell $_DFF_P_ 0 -cell $_DFF_PP0_ 0 -cell $_DFF_PP1_ 0
+check
+stat
+write_verilog -noattr synth/sample_window_filter_synth.v

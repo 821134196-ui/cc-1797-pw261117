@@ -1,0 +1,5 @@
+PASS
+errors=0
+handshakes=39
+drop_window=39
+drop_overflow=2

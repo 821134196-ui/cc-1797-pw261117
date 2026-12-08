@@ -1,0 +1,83 @@
+# sample_window_filter 定向仿真 ASCII 时间线（每一行=一个时钟拍 beat）
+# 列含义: c=判定用计数器; win=当拍生效半开窗; ev=输入序号(==beat); hit=窗内; rdy=下游就绪; vld=输出有效; hs=本拍握手输出序号(-无);
+# pu/po=入/出队; ovf=溢出丢新; wd=窗外丢; fc=拍后占用; dw/do=两类累计计数
+00 c= 0 win=[ 2,12) ev= 0 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw= 1 do=0
+01 c= 1 win=[ 2,12) ev= 1 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw= 2 do=0
+02 c= 2 win=[ 2,12) ev= 2 hit=1 rdy=0 vld=0 hs= - pu=1 po=0 ovf=0 wd=0 fc=1 dw= 2 do=0
+03 c= 3 win=[ 2,12) ev= 3 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=2 dw= 2 do=0
+04 c= 4 win=[ 2,12) ev= 4 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=3 dw= 2 do=0
+05 c= 5 win=[ 2,12) ev= 5 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=4 dw= 2 do=0
+06 c= 6 win=[ 2,12) ev= 6 hit=1 rdy=1 vld=1 hs= 2 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+07 c= 7 win=[ 2,12) ev= 7 hit=1 rdy=1 vld=1 hs= 3 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+08 c= 8 win=[ 2,12) ev= 8 hit=1 rdy=1 vld=1 hs= 4 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+09 c= 9 win=[ 2,12) ev= 9 hit=1 rdy=1 vld=1 hs= 5 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+10 c=10 win=[ 2,12) ev=10 hit=1 rdy=1 vld=1 hs= 6 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+11 c=11 win=[ 2,12) ev=11 hit=1 rdy=1 vld=1 hs= 7 pu=1 po=1 ovf=0 wd=0 fc=4 dw= 2 do=0
+12 c=12 win=[ 2,12) ev=12 hit=0 rdy=1 vld=1 hs= 8 pu=0 po=1 ovf=0 wd=1 fc=3 dw= 3 do=0
+13 c=13 win=[ 2,12) ev=13 hit=0 rdy=1 vld=1 hs= 9 pu=0 po=1 ovf=0 wd=1 fc=2 dw= 4 do=0
+14 c=14 win=[ 2,12) ev=14 hit=0 rdy=1 vld=1 hs=10 pu=0 po=1 ovf=0 wd=1 fc=1 dw= 5 do=0
+15 c=15 win=[ 2,12) ev=15 hit=0 rdy=1 vld=1 hs=11 pu=0 po=1 ovf=0 wd=1 fc=0 dw= 6 do=0
+16 c= 0 win=[12, 4) ev=16 hit=1 rdy=1 vld=0 hs= - pu=1 po=0 ovf=0 wd=0 fc=1 dw= 6 do=0
+17 c= 1 win=[12, 4) ev=17 hit=1 rdy=1 vld=1 hs=16 pu=1 po=1 ovf=0 wd=0 fc=1 dw= 6 do=0
+18 c= 2 win=[12, 4) ev=18 hit=1 rdy=1 vld=1 hs=17 pu=1 po=1 ovf=0 wd=0 fc=1 dw= 6 do=0
+19 c= 3 win=[12, 4) ev=19 hit=1 rdy=1 vld=1 hs=18 pu=1 po=1 ovf=0 wd=0 fc=1 dw= 6 do=0
+20 c= 4 win=[12, 4) ev=20 hit=0 rdy=1 vld=1 hs=19 pu=0 po=1 ovf=0 wd=1 fc=0 dw= 7 do=0
+21 c= 5 win=[12, 4) ev=21 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw= 8 do=0
+22 c= 6 win=[12, 4) ev=22 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw= 9 do=0
+23 c= 7 win=[12, 4) ev=23 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=10 do=0
+24 c= 8 win=[12, 4) ev=24 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=11 do=0
+25 c= 9 win=[12, 4) ev=25 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=12 do=0
+26 c=10 win=[12, 4) ev=26 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=13 do=0
+27 c=11 win=[12, 4) ev=27 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=14 do=0
+28 c=12 win=[12, 4) ev=28 hit=1 rdy=0 vld=0 hs= - pu=1 po=0 ovf=0 wd=0 fc=1 dw=14 do=0
+29 c=13 win=[12, 4) ev=29 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=2 dw=14 do=0
+30 c=14 win=[12, 4) ev=30 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=3 dw=14 do=0
+31 c=15 win=[12, 4) ev=31 hit=1 rdy=0 vld=1 hs= - pu=1 po=0 ovf=0 wd=0 fc=4 dw=14 do=0
+32 c= 0 win=[ 0, 8) ev=32 hit=1 rdy=0 vld=1 hs= - pu=0 po=0 ovf=1 wd=0 fc=4 dw=14 do=1
+33 c= 1 win=[ 0, 8) ev=33 hit=1 rdy=0 vld=1 hs= - pu=0 po=0 ovf=1 wd=0 fc=4 dw=14 do=2
+34 c= 2 win=[ 0, 8) ev=34 hit=1 rdy=1 vld=1 hs=28 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+35 c= 3 win=[ 0, 8) ev=35 hit=1 rdy=1 vld=1 hs=29 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+36 c= 4 win=[ 0, 8) ev=36 hit=1 rdy=1 vld=1 hs=30 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+37 c= 5 win=[ 0, 8) ev=37 hit=1 rdy=1 vld=1 hs=31 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+38 c= 6 win=[ 0, 8) ev=38 hit=1 rdy=1 vld=1 hs=34 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+39 c= 7 win=[ 0, 8) ev=39 hit=1 rdy=1 vld=1 hs=35 pu=1 po=1 ovf=0 wd=0 fc=4 dw=14 do=2
+40 c= 8 win=[ 0, 8) ev=40 hit=0 rdy=1 vld=1 hs=36 pu=0 po=1 ovf=0 wd=1 fc=3 dw=15 do=2
+41 c= 9 win=[ 0, 8) ev=41 hit=0 rdy=1 vld=1 hs=37 pu=0 po=1 ovf=0 wd=1 fc=2 dw=16 do=2
+42 c=10 win=[ 0, 8) ev=42 hit=0 rdy=1 vld=1 hs=38 pu=0 po=1 ovf=0 wd=1 fc=1 dw=17 do=2
+43 c=11 win=[ 0, 8) ev=43 hit=0 rdy=1 vld=1 hs=39 pu=0 po=1 ovf=0 wd=1 fc=0 dw=18 do=2
+44 c=12 win=[ 0, 8) ev=44 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=19 do=2
+45 c=13 win=[ 0, 8) ev=45 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=20 do=2
+46 c=14 win=[ 0, 8) ev=46 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=21 do=2
+47 c=15 win=[ 0, 8) ev=47 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=22 do=2
+48 c= 0 win=[ 5, 5) ev=48 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=23 do=2
+49 c= 1 win=[ 5, 5) ev=49 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=24 do=2
+50 c= 2 win=[ 5, 5) ev=50 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=25 do=2
+51 c= 3 win=[ 5, 5) ev=51 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=26 do=2
+52 c= 4 win=[ 5, 5) ev=52 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=27 do=2
+53 c= 5 win=[ 5, 5) ev=53 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=28 do=2
+54 c= 6 win=[ 5, 5) ev=54 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=29 do=2
+55 c= 7 win=[ 5, 5) ev=55 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=30 do=2
+56 c= 8 win=[ 5, 5) ev=56 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=31 do=2
+57 c= 9 win=[ 5, 5) ev=57 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=32 do=2
+58 c=10 win=[ 5, 5) ev=58 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=33 do=2
+59 c=11 win=[ 5, 5) ev=59 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=34 do=2
+60 c=12 win=[ 5, 5) ev=60 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=35 do=2
+61 c=13 win=[ 5, 5) ev=61 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=36 do=2
+62 c=14 win=[ 5, 5) ev=62 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=37 do=2
+63 c=15 win=[ 5, 5) ev=63 hit=0 rdy=1 vld=0 hs= - pu=0 po=0 ovf=0 wd=1 fc=0 dw=38 do=2
+64 c= 0 win=[ 0,15) ev=64 hit=1 rdy=1 vld=0 hs= - pu=1 po=0 ovf=0 wd=0 fc=1 dw=38 do=2
+65 c= 1 win=[ 0,15) ev=65 hit=1 rdy=1 vld=1 hs=64 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+66 c= 2 win=[ 0,15) ev=66 hit=1 rdy=1 vld=1 hs=65 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+67 c= 3 win=[ 0,15) ev=67 hit=1 rdy=1 vld=1 hs=66 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+68 c= 4 win=[ 0,15) ev=68 hit=1 rdy=1 vld=1 hs=67 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+69 c= 5 win=[ 0,15) ev=69 hit=1 rdy=1 vld=1 hs=68 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+70 c= 6 win=[ 0,15) ev=70 hit=1 rdy=1 vld=1 hs=69 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+71 c= 7 win=[ 0,15) ev=71 hit=1 rdy=1 vld=1 hs=70 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+72 c= 8 win=[ 0,15) ev=72 hit=1 rdy=1 vld=1 hs=71 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+73 c= 9 win=[ 0,15) ev=73 hit=1 rdy=1 vld=1 hs=72 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+74 c=10 win=[ 0,15) ev=74 hit=1 rdy=1 vld=1 hs=73 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+75 c=11 win=[ 0,15) ev=75 hit=1 rdy=1 vld=1 hs=74 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+76 c=12 win=[ 0,15) ev=76 hit=1 rdy=1 vld=1 hs=75 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+77 c=13 win=[ 0,15) ev=77 hit=1 rdy=1 vld=1 hs=76 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+78 c=14 win=[ 0,15) ev=78 hit=1 rdy=1 vld=1 hs=77 pu=1 po=1 ovf=0 wd=0 fc=1 dw=38 do=2
+79 c=15 win=[ 0,15) ev=79 hit=0 rdy=1 vld=1 hs=78 pu=0 po=1 ovf=0 wd=1 fc=0 dw=39 do=2
